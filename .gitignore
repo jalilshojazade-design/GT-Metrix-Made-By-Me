@@ -22,3 +22,6 @@ desktop.ini
 # Environment variable files, in case any are added later (API keys, secrets, etc.)
 .env
 .env.local
+
+# Keep any intentionally tracked baseline/reference files (adjust if needed)
+!baseline/
